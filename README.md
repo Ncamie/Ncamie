@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=IT+Graduate+%7C+Software+Developer;AI+%26+Technology+Enthusiast;QA+%26+Software+Testing+Enthusiast;Building+Intelligent+Digital+Solutions;IT+Support+Intern;Future+AI+Engineer+from+South+Africa" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=IT+Graduate+%7C+Software+Developer;AI+%26+Technology+Enthusiast;QA+%26+Software+Testing+Enthusiast;Building+Intelligent+Digital+Solutions;AI+Dev+and+Service+Desk+Trainee;Future+AI+Engineer+from+South+Africa" />
 
 </div>
 
