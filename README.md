@@ -378,8 +378,8 @@ mindmap
 
 <div align="center">
 
-<a href="https://github.com/Ncamie" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://www.linkedin.com/in/ncamisile-n-748901276" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Ncamie">
